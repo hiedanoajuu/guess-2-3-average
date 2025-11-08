@@ -60,32 +60,15 @@ int human_input(int round, int player){
     scanf("%d", &re);
     clear_input_buffer();
 
-    if(re > 100){
-        re = 100;
-    }
-    if(re < 0){
-        re = 0;
-    }
-
     return re;
 }
 
-int bayes_input(double avg, int round){
-    if(round == 0){
-        return randint(20, 40);
+int bayes_input(double avg){ 
+    int n = randint(1, 5);
+    for(int i = 0; i < n; i++){
+        avg = avg * 2 / 3;
     }
-    else{
-        int re = avg;
-        if (re > 100 || re < 0){
-            re = randint(20, 40);    // Please consider the overflow as forgetting
-        }
-        
-        int n = randint(1, 3);
-        for(int i = 0; i < n; i++){
-            re = re * 2 / 3;
-        }
-        return re;
-    }
+    return (int)avg;
 }
 
 int chaos_input(){
@@ -101,14 +84,19 @@ int chaos_input(){
 }
 
 int mule_input(int fixed_target, double avg){
+    int target;
     avg = avg * 2 / 3;
     if(avg > fixed_target){
-        return fixed_target + randint(0, 5);
+        target = fixed_target + randint(0, 5);
     }else if(avg < fixed_target){
-        return fixed_target - randint(0, 5);
+        target = fixed_target - randint(0, 5);
     }else{
-        return fixed_target;
+        target = fixed_target;
     }
+    
+    return target;
+
+
 }
 
 int anole_input(int closest){
@@ -165,7 +153,7 @@ int main(){
     int guess_last;
 
     // AI condition
-    double avg_last;
+    double avg_last = randint(20, 40);
     double closest;
     double closest_last = randint(20, 40);
     double farthest;
@@ -188,7 +176,7 @@ int main(){
                     break;
 
                     case BAYES:
-                        players[player].guess = bayes_input(avg_last, round);
+                        players[player].guess = bayes_input(avg_last);
                     break;
 
                     case CHAOS:
@@ -203,15 +191,25 @@ int main(){
                         players[player].guess = anole_input(closest_last);
                     break;
                 }
+                
+                // Edge check
+                if(players[player].guess < 0){
+                    players[player].guess = 0;
+                }
+                if(players[player].guess > 100){
+                    players[player].guess = 100;
+                }
+
                 if(guess_last > 100){
                     guess_last = players[player].guess;
                 }
                 if(guess_last != players[player].guess){
                     guess_equal = 1;
                 }
+
                 printf("%d, %d\n", guess_last, players[player].guess);
                 guess_last = players[player].guess;
-                avg_last += players[player].guess;
+                target += players[player].guess;
             }
         }
         
@@ -221,8 +219,9 @@ int main(){
         clear_screen();
 
         // Calculate target
-        avg_last /= players_num;
-        target = avg_last * 2 / 3;
+        target /= active;
+        avg_last = target;
+        target = target * 2 / 3;
          
         printf("Round %d\n", round);
         printf("Target: %.2f\n\n", target);
@@ -259,7 +258,7 @@ int main(){
             }
         }
         
-        printf("\nActive: %d\n", active); 
+        printf("\nActive: %d / %d\n", active, players_num); 
         round += 1;
         
         getchar();
@@ -275,5 +274,8 @@ int main(){
         }
         printf("\n");
     }
+    
+    getchar();
+
     return 0;
 }
