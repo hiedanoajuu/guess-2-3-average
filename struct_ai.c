@@ -87,9 +87,9 @@ int mule_input(int fixed_target, double avg){
     int target;
     avg = avg * 2 / 3;
     if(avg > fixed_target){
-        target = fixed_target + randint(0, 5);
+        target = fixed_target + randint(0, 10);
     }else if(avg < fixed_target){
-        target = fixed_target - randint(0, 5);
+        target = fixed_target - randint(0, 10);
     }else{
         target = fixed_target;
     }
