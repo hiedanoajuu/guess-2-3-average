@@ -78,7 +78,7 @@ int chaos_input(){
         break;
 
         default:
-            return randint(20, 40);
+            return randint(20, 60);
         break;
     }
 }
@@ -86,9 +86,9 @@ int chaos_input(){
 int mule_input(int fixed_target, double avg){
     int target;
     avg = avg * 2 / 3;
-    if(avg > fixed_target){
+    if(avg < fixed_target){
         target = fixed_target + randint(0, 10);
-    }else if(avg < fixed_target){
+    }else if(avg > fixed_target){
         target = fixed_target - randint(0, 10);
     }else{
         target = fixed_target;
