@@ -49,7 +49,7 @@ double absu(double a){
     }
 }
 
-// Input functions for Human & Bayes
+// Input functions for players
 
 int human_input(int round, int player){
     int re;
@@ -80,7 +80,7 @@ int bayes_input(double avg, int round){
             re = randint(20, 40);    // Please consider the overflow as forgetting
         }
         
-        int n = randint(1,3);
+        int n = randint(1, 3);
         for(int i = 0; i < n; i++){
             re = re * 2 / 3;
         }
@@ -88,6 +88,32 @@ int bayes_input(double avg, int round){
     }
 }
 
+int chaos_input(){
+    switch(randint(1, 3)){
+        case 1:
+            return randint(0, 100);
+        break;
+
+        default:
+            return randint(20, 40);
+        break;
+    }
+}
+
+int mule_input(int fixed_target, double avg){
+    avg = avg * 2 / 3;
+    if(avg > fixed_target){
+        return fixed_target + randint(0, 5);
+    }else if(avg < fixed_target){
+        return fixed_target - randint(0, 5);
+    }else{
+        return fixed_target;
+    }
+}
+
+int anole_input(int closest){
+    return closest + randint(0,10) - 5;
+}
 
 int main(){
     int players_num;
@@ -166,15 +192,15 @@ int main(){
                     break;
 
                     case CHAOS:
-                        players[player].guess = randint(0, 100);
+                        players[player].guess = chaos_input();
                     break;
 
                     case MULE:
-                        players[player].guess = fixed_target;
+                        players[player].guess = mule_input(fixed_target, avg_last);
                     break;
 
                     case ANOLE:
-                        players[player].guess = closest_last;
+                        players[player].guess = anole_input(closest_last);
                     break;
                 }
                 if(guess_last > 100){
