@@ -207,7 +207,6 @@ int main(){
                     guess_equal = 1;
                 }
 
-                printf("%d, %d\n", guess_last, players[player].guess);
                 guess_last = players[player].guess;
                 target += players[player].guess;
             }
