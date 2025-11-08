@@ -205,9 +205,8 @@ int main(){
                 }
                 if(guess_last != players[player].guess){
                     guess_equal = 1;
+                    guess_last = players[player].guess;
                 }
-
-                guess_last = players[player].guess;
                 target += players[player].guess;
             }
         }
