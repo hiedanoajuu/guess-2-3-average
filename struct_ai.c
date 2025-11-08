@@ -72,12 +72,12 @@ int human_input(int round, int player){
 
 int bayes_input(double avg, int round){
     if(round == 0){
-        return 33;
+        return randint(20, 40);
     }
     else{
         int re = avg;
         if (re > 100 || re < 0){
-            re = 33;    // Please consider the overflow as forgetting
+            re = randint(20, 40);    // Please consider the overflow as forgetting
         }
         
         int n = randint(1,3);
@@ -141,7 +141,7 @@ int main(){
     // AI condition
     double avg_last;
     double closest;
-    double closest_last = 33;
+    double closest_last = randint(20, 40);
     double farthest;
     int fixed_target = randint(0,4) * 25;
 
