@@ -10,7 +10,7 @@
 #include<time.h>
 
 struct Player{
-    int type; // 0:Human; 1: Bayes; 2: Chaos; 3: Mule; 4: Imitator
+    int type;
     int score;
     int guess;
     double differ;
@@ -71,15 +71,20 @@ int bayes_input(double avg){
     return (int)avg;
 }
 
-int chaos_input(){
-    switch(randint(1, 3)){
-        case 1:
-            return randint(0, 100);
-        break;
-
-        default:
-            return randint(20, 60);
-        break;
+int chaos_input(int score, int closest){
+    if(score >= 10){
+        // High
+        return closest + randint(0, 20) - 10;
+    }else if(score <= 2){
+        // Low
+        if(closest < 50){
+            return randint(0, 10);
+        }else{
+            return randint(90, 100);
+        }
+    }else{
+        // Moderate
+        return closest + randint(0, 40) - 20;
     }
 }
 
@@ -99,8 +104,17 @@ int mule_input(int fixed_target, double avg){
 
 }
 
-int anole_input(int closest){
-    return closest + randint(0,10) - 5;
+int anole_input(int closest, double avg){
+    avg = avg * 2 / 3;
+    if(avg > closest){
+        closest += randint(0, 5);
+    }else if(avg < closest){
+        closest -= randint(0, 5);
+    }else{
+        closest = closest + randint(0, 10) - 5;
+    }
+
+    return closest;
 }
 
 int main(){
@@ -147,10 +161,9 @@ int main(){
     
     // Game condition
     int round = 0;
-    int active = players_num;
+    int alive = players_num;
     double target;
-    int guess_equal = 0;
-    int guess_last;
+    int zero;
 
     // AI condition
     double avg_last = randint(20, 40);
@@ -158,14 +171,16 @@ int main(){
     double closest_last = randint(20, 40);
     double farthest;
     int fixed_target = randint(0,4) * 25;
+    double target_differ;
 
     getchar();
 
-    while(active > 2 && guess_equal == 0){
+    while(alive > 2 && alive != zero){
         target = 0;
+        target_differ = 100;
         closest = 100;
         farthest = 0;
-        guess_last = 101; //Triggered by 1st player
+        zero = 0;
 
         // Get player input
         for(int player = 0; player < players_num; player++){
@@ -180,7 +195,7 @@ int main(){
                     break;
 
                     case CHAOS:
-                        players[player].guess = chaos_input();
+                        players[player].guess = chaos_input(players[player].score, closest_last);
                     break;
 
                     case MULE:
@@ -188,7 +203,7 @@ int main(){
                     break;
 
                     case ANOLE:
-                        players[player].guess = anole_input(closest_last);
+                        players[player].guess = anole_input(closest_last, avg_last);
                     break;
                 }
                 
@@ -199,28 +214,29 @@ int main(){
                 if(players[player].guess > 100){
                     players[player].guess = 100;
                 }
-
-                if(guess_last > 100){
-                    guess_last = players[player].guess;
-                }
-                if(guess_last != players[player].guess){
-                    guess_equal = 1;
-                    guess_last = players[player].guess;
+                if(!players[player].guess){
+                    zero ++;
                 }
                 target += players[player].guess;
             }
         }
         
         // Guess Equal then finish
-        guess_equal = !guess_equal;
-
         clear_screen();
 
         // Calculate target
-        target /= active;
+        target /= alive;
         avg_last = target;
         target = target * 2 / 3;
-         
+        
+        // Mule's fixed target
+        for(int i = 0; i < 5; i++){
+            if(absu(target - i*25) < target_differ){
+                fixed_target = i * 25;
+                target_differ = absu(target - i*25); 
+            }
+        }
+
         printf("Round %d\n", round);
         printf("Target: %.2f\n\n", target);
         for(int player = 0; player < players_num; player++){
@@ -238,25 +254,28 @@ int main(){
             }
         }
 
-        
         // Refresh the score
         printf("\nScore:\n");
         for(int player = 0; player < players_num; player++){
             if(players[player].score > 0){
                 if(players[player].differ == closest){
-                    players[player].score += 1;
+                    players[player].score ++;
                 }
                 if(players[player].differ == farthest){
-                    players[player].score -= 1;
+                    if(players[player].score >= 4){
+                        players[player].score -= 2;
+                    }else{
+                        players[player].score --;
+                    }
                 }
                 if(players[player].score <= 0){
-                    active -= 1;
+                    alive -= 1;
                 }
                 printf("Player %d: %d\n", player, players[player].score);
             }
         }
         
-        printf("\nActive: %d / %d\n", active, players_num); 
+        printf("\nAlive: %d / %d\n", alive, players_num); 
         round += 1;
         
         getchar();
@@ -264,15 +283,37 @@ int main(){
     }
 
     printf("GAME OVER !\n\n");
-
+    
+    int max = 0;
+    char* type_name; 
     for(int player = 0; player < players_num; player++){
-        printf("Player %d: %d    ", player, players[player].type);
+        switch(players[player].type){
+            case HUMAN: type_name = "HUMAN"; break;
+            case BAYES: type_name = "BAYES"; break;
+            case CHAOS: type_name = "CHAOS"; break;
+            case MULE: type_name = "MULE"; break;
+            case ANOLE: type_name = "ANOLE"; break;
+        default: type_name = "UNDEF";
+        }
+
+        printf("Player %d (%s): %d    ", player, type_name, players[player].score);
+        if(players[player].score > max){
+            max = players[player].score;
+        }
         if(players[player].score > 0){
-            printf("WIN!");
+            printf("ALIVE");
         }
         printf("\n");
     }
+
+    printf("\nWINNER:");
+    for(int player = 0; player < players_num; player++){
+        if(players[player].score == max){
+            printf(" %d", player);
+        }
+    }
     
+    printf("\n");
     getchar();
 
     return 0;
