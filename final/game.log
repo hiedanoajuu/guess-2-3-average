@@ -1,0 +1,287 @@
+=== Game Log ===
+Human players: 0, AI players: 5
+
+Player 0 (4): 5
+Player 1 (4): 5
+Player 2 (3): 5
+Player 3 (4): 5
+Player 4 (4): 5
+
+--- Round 0 ---
+Avg: 49.60, Target: 33.07, Closest: 34.00
+
+Player 0 (4): guess=39, score=5
+Player 1 (4): guess=34, score=6
+Player 2 (3): guess=100, score=3
+Player 3 (4): guess=37, score=5
+Player 4 (4): guess=38, score=5
+Alive: 5 / 5
+
+
+
+--- Round 1 ---
+Avg: 28.20, Target: 18.80, Closest: 15.00
+
+Player 0 (4): guess=33, score=5
+Player 1 (4): guess=34, score=4
+Player 2 (3): guess=15, score=4
+Player 3 (4): guess=30, score=5
+Player 4 (4): guess=29, score=5
+Alive: 5 / 5
+
+
+
+--- Round 2 ---
+Avg: 19.80, Target: 13.20, Closest: 18.00
+
+Player 0 (4): guess=18, score=6
+Player 1 (4): guess=18, score=5
+Player 2 (3): guess=27, score=2
+Player 3 (4): guess=18, score=6
+Player 4 (4): guess=18, score=6
+Alive: 5 / 5
+
+
+
+--- Round 3 ---
+Avg: 19.20, Target: 12.80, Closest: 13.00
+
+Player 0 (4): guess=18, score=6
+Player 1 (4): guess=17, score=5
+Player 2 (3): guess=34, score=1
+Player 3 (4): guess=13, score=7
+Player 4 (4): guess=14, score=6
+Alive: 5 / 5
+
+
+
+--- Round 4 ---
+Avg: 8.40, Target: 5.60, Closest: 8.00
+
+Player 0 (4): guess=8, score=7
+Player 1 (4): guess=11, score=5
+Player 2 (3): guess=0, score=1
+Player 3 (4): guess=11, score=7
+Player 4 (4): guess=12, score=4
+Alive: 5 / 5
+
+
+
+--- Round 5 ---
+Avg: 5.00, Target: 3.33, Closest: 3.00
+
+Player 0 (4): guess=8, score=5
+Player 1 (4): guess=3, score=6
+Player 2 (3): guess=0, score=1
+Player 3 (4): guess=6, score=7
+Player 4 (4): guess=8, score=2
+Alive: 5 / 5
+
+
+
+--- Round 6 ---
+Avg: 5.40, Target: 3.60, Closest: 5.00
+
+Player 0 (4): guess=8, score=3
+Player 1 (4): guess=5, score=7
+Player 2 (3): guess=0, score=1
+Player 3 (4): guess=8, score=5
+Player 4 (4): guess=6, score=2
+Alive: 5 / 5
+
+
+
+--- Round 7 ---
+Avg: 1.20, Target: 0.80, Closest: 1.00
+
+Player 0 (4): guess=0, score=3
+Player 1 (4): guess=5, score=5
+Player 2 (3): guess=0, score=1
+Player 3 (4): guess=1, score=6
+Player 4 (4): guess=0, score=2
+Alive: 5 / 5
+
+
+
+--- Round 8 ---
+Avg: 0.20, Target: 0.13, Closest: 0.00
+
+Player 0 (4): guess=1, score=2
+Player 1 (4): guess=0, score=6
+Player 2 (3): guess=0, score=2
+Player 3 (4): guess=0, score=7
+Player 4 (4): guess=0, score=3
+Alive: 5 / 5
+
+
+
+--- Round 9 ---
+Avg: 2.80, Target: 1.87, Closest: 1.00
+
+Player 0 (4): guess=4, score=2
+Player 1 (4): guess=1, score=7
+Player 2 (3): guess=0, score=2
+Player 3 (4): guess=5, score=5
+Player 4 (4): guess=4, score=3
+Alive: 5 / 5
+
+
+
+--- Round 10 ---
+Avg: 2.20, Target: 1.47, Closest: 1.00
+
+Player 0 (4): guess=1, score=3
+Player 1 (4): guess=3, score=7
+Player 2 (3): guess=0, score=2
+Player 3 (4): guess=2, score=5
+Player 4 (4): guess=5, score=2
+Alive: 5 / 5
+
+
+
+--- Round 11 ---
+Avg: 3.20, Target: 2.13, Closest: 2.00
+
+Player 0 (4): guess=3, score=3
+Player 1 (4): guess=2, score=8
+Player 2 (3): guess=0, score=2
+Player 3 (4): guess=6, score=3
+Player 4 (4): guess=5, score=2
+Alive: 5 / 5
+
+
+
+--- Round 12 ---
+Avg: 3.00, Target: 2.00, Closest: 2.00
+
+Player 0 (4): guess=2, score=4
+Player 1 (4): guess=4, score=8
+Player 2 (3): guess=0, score=2
+Player 3 (4): guess=6, score=2
+Player 4 (4): guess=3, score=2
+Alive: 5 / 5
+
+
+
+--- Round 13 ---
+Avg: 2.20, Target: 1.47, Closest: 1.00
+
+Player 0 (4): guess=1, score=5
+Player 1 (4): guess=7, score=6
+Player 2 (3): guess=0, score=2
+Player 3 (4): guess=0, score=2
+Player 4 (4): guess=3, score=2
+Alive: 5 / 5
+
+
+
+--- Round 14 ---
+Avg: 4.60, Target: 3.07, Closest: 5.00
+
+Player 0 (4): guess=6, score=5
+Player 1 (4): guess=5, score=7
+Player 2 (3): guess=0, score=1
+Player 3 (4): guess=6, score=2
+Player 4 (4): guess=6, score=2
+Alive: 5 / 5
+
+
+
+--- Round 15 ---
+Avg: 1.80, Target: 1.20, Closest: 2.00
+
+Player 0 (4): guess=2, score=6
+Player 1 (4): guess=2, score=8
+Player 2 (3): guess=0, score=1
+Player 3 (4): guess=0, score=2
+Player 4 (4): guess=5, score=1
+Alive: 5 / 5
+
+
+
+--- Round 16 ---
+Avg: 0.40, Target: 0.27, Closest: 0.00
+
+Player 0 (4): guess=0, score=7
+Player 1 (4): guess=0, score=9
+Player 2 (3): guess=0, score=2
+Player 3 (4): guess=0, score=3
+Player 4 (4): guess=2, score=0
+Alive: 4 / 5
+
+
+
+--- Round 17 ---
+Avg: 3.50, Target: 2.33, Closest: 4.00
+
+Player 0 (4): guess=5, score=5
+Player 1 (4): guess=4, score=10
+Player 2 (3): guess=0, score=2
+Player 3 (4): guess=5, score=2
+Alive: 4 / 5
+
+
+
+--- Round 18 ---
+Avg: 1.25, Target: 0.83, Closest: 0.00
+
+Player 0 (4): guess=3, score=3
+Player 1 (4): guess=2, score=10
+Player 2 (3): guess=0, score=3
+Player 3 (4): guess=0, score=3
+Alive: 4 / 5
+
+
+
+--- Round 19 ---
+Avg: 2.00, Target: 1.33, Closest: 0.00
+
+Player 0 (4): guess=0, score=4
+Player 1 (4): guess=4, score=8
+Player 2 (3): guess=0, score=4
+Player 3 (4): guess=4, score=2
+Alive: 4 / 5
+
+
+
+--- Round 20 ---
+Avg: 2.00, Target: 1.33, Closest: 0.00
+
+Player 0 (4): guess=0, score=5
+Player 1 (4): guess=5, score=6
+Player 2 (3): guess=0, score=5
+Player 3 (4): guess=3, score=2
+Alive: 4 / 5
+
+
+
+--- Round 21 ---
+Avg: 1.25, Target: 0.83, Closest: 1.00
+
+Player 0 (4): guess=2, score=3
+Player 1 (4): guess=1, score=7
+Player 2 (3): guess=0, score=5
+Player 3 (4): guess=2, score=1
+Alive: 4 / 5
+
+
+
+--- Round 22 ---
+Avg: 0.00, Target: 0.00, Closest: 0.00
+
+Player 0 (4): guess=0, score=2
+Player 1 (4): guess=0, score=6
+Player 2 (3): guess=0, score=4
+Player 3 (4): guess=0, score=1
+Alive: 4 / 5
+
+
+
+---Game Over !---
+Player 0 (ANOLE): score=2
+Player 1 (ANOLE): score=6
+Player 2 (MULE): score=4
+Player 3 (ANOLE): score=1
+Player 4 (ANOLE): score=0
+
+WINNER: 1 
