@@ -1,3 +1,12 @@
+/* Guess 2/3 of the Average
+ * 
+ * @author  Ajuu Hieda
+ * @modified 2025-11-15
+ * @license MIT
+ */
+
+// player.c
+
 #include "game.h"
 
 void init_players(Player* players, int human_num, int ai_num, int players_num){

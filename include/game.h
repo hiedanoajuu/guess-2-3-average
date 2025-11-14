@@ -1,3 +1,10 @@
+/* Guess 2/3 of the Average
+ * 
+ * @author  Ajuu Hieda
+ * @modified 2025-11-15
+ * @license MIT
+ */
+
 // game.h
 #ifndef GAME_H
 #define GAME_H

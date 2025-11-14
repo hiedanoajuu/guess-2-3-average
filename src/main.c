@@ -1,9 +1,11 @@
-/* Guess 2/3 of the Average (AI Edition)
+/* Guess 2/3 of the Average
  * 
  * @author  Ajuu Hieda
- * @modified 2025-11-08
+ * @modified 2025-11-15
  * @license MIT
  */
+
+// main.c
 
 #include "game.h"
 

@@ -1,4 +1,12 @@
+/* Guess 2/3 of the Average
+ * 
+ * @author  Ajuu Hieda
+ * @modified 2025-11-15
+ * @license MIT
+ */
+
 // log.c
+
 #include "game.h"
 
 FILE *log_file = NULL;

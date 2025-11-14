@@ -1,4 +1,12 @@
+/* Guess 2/3 of the Average
+ * 
+ * @author  Ajuu Hieda
+ * @modified 2025-11-15
+ * @license MIT
+ */
+
 // game.c
+
 #include "game.h"
 
 GameState init_game(){
@@ -6,7 +14,7 @@ GameState init_game(){
 
     srand(time(NULL));
 
-    printf("Guess 2/3 of the Average\n\n");
+    printf("Guess 2/3 of the Average By Ajuu Hieda\n\n");
     printf("Rules:\n");
     printf("The target number is 2/3 of the average of all guesses.\n");
     printf("The player whose guess is CLOSEST to the target gains +1 point;\n");
@@ -133,5 +141,6 @@ void game_over(GameState* game, Player* players){
     
     printf("\n");
     write_log(" \n");
+    close_log();
 }
 

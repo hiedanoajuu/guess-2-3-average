@@ -1,0 +1,124 @@
+=== Game Log ===
+Human players: 0, AI players: 5
+
+Player 0 (1): 5
+Player 1 (4): 5
+Player 2 (3): 5
+Player 3 (3): 5
+Player 4 (3): 5
+
+--- Round 0 ---
+Avg: 67.60, Target: 45.07, Closest: 20.00
+
+Player 0 (1): guess=20, score=6
+Player 1 (4): guess=18, score=5
+Player 2 (3): guess=100, score=3
+Player 3 (3): guess=100, score=3
+Player 4 (3): guess=100, score=3
+Alive: 5 / 5
+
+
+
+--- Round 1 ---
+Avg: 44.00, Target: 29.33, Closest: 25.00
+
+Player 0 (1): guess=20, score=6
+Player 1 (4): guess=25, score=6
+Player 2 (3): guess=58, score=3
+Player 3 (3): guess=58, score=3
+Player 4 (3): guess=59, score=2
+Alive: 5 / 5
+
+
+
+--- Round 2 ---
+Avg: 19.20, Target: 12.80, Closest: 8.00
+
+Player 0 (1): guess=8, score=7
+Player 1 (4): guess=26, score=4
+Player 2 (3): guess=20, score=3
+Player 3 (3): guess=20, score=3
+Player 4 (3): guess=22, score=2
+Alive: 5 / 5
+
+
+
+--- Round 3 ---
+Avg: 2.60, Target: 1.73, Closest: 2.00
+
+Player 0 (1): guess=2, score=8
+Player 1 (4): guess=11, score=2
+Player 2 (3): guess=0, score=3
+Player 3 (3): guess=0, score=3
+Player 4 (3): guess=0, score=2
+Alive: 5 / 5
+
+
+
+--- Round 4 ---
+Avg: 0.20, Target: 0.13, Closest: 0.00
+
+Player 0 (1): guess=1, score=6
+Player 1 (4): guess=0, score=3
+Player 2 (3): guess=0, score=4
+Player 3 (3): guess=0, score=4
+Player 4 (3): guess=0, score=3
+Alive: 5 / 5
+
+
+
+--- Round 5 ---
+Avg: 0.60, Target: 0.40, Closest: 0.00
+
+Player 0 (1): guess=0, score=7
+Player 1 (4): guess=3, score=2
+Player 2 (3): guess=0, score=5
+Player 3 (3): guess=0, score=5
+Player 4 (3): guess=0, score=4
+Alive: 5 / 5
+
+
+
+--- Round 6 ---
+Avg: 0.80, Target: 0.53, Closest: 0.00
+
+Player 0 (1): guess=0, score=8
+Player 1 (4): guess=4, score=1
+Player 2 (3): guess=0, score=6
+Player 3 (3): guess=0, score=6
+Player 4 (3): guess=0, score=5
+Alive: 5 / 5
+
+
+
+--- Round 7 ---
+Avg: 0.60, Target: 0.40, Closest: 0.00
+
+Player 0 (1): guess=0, score=9
+Player 1 (4): guess=3, score=0
+Player 2 (3): guess=0, score=7
+Player 3 (3): guess=0, score=7
+Player 4 (3): guess=0, score=6
+Alive: 4 / 5
+
+
+
+--- Round 8 ---
+Avg: 0.00, Target: 0.00, Closest: 0.00
+
+Player 0 (1): guess=0, score=8
+Player 2 (3): guess=0, score=6
+Player 3 (3): guess=0, score=6
+Player 4 (3): guess=0, score=5
+Alive: 4 / 5
+
+
+
+---Game Over !---
+Player 0 (BAYES): score=8
+Player 1 (ANOLE): score=0
+Player 2 (MULE): score=6
+Player 3 (MULE): score=6
+Player 4 (MULE): score=5
+
+WINNER: 0 

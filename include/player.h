@@ -1,4 +1,12 @@
+/* Guess 2/3 of the Average
+ * 
+ * @author  Ajuu Hieda
+ * @modified 2025-11-15
+ * @license MIT
+ */
+
 // player.h
+
 #ifndef PLAYER_H
 #define PLAYER_H
 typedef struct Player {
